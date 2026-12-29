@@ -144,5 +144,4 @@ data/                   8 mock policy documents (2 role-restricted)
 eval/golden_dataset.jsonl   20 labeled evaluation cases
 eval/run_eval.py        Recall@3 / citation / refusal / leakage report
 tests/test_rag.py       13 unit tests
-INTERVIEW_SCRIPT.md     how to present and demo this project
 ```
